@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d00pn0r6vls5c"
+path="res://.godot/imported/pad_bp.obj-22d98703a636c885b522807907f58bcd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pad_bp.obj-22d98703a636c885b522807907f58bcd.mesh"]
+
+source_file="res://assets/models/pad_bp.obj"
+dest_files=["res://.godot/imported/pad_bp.obj-22d98703a636c885b522807907f58bcd.mesh", "res://.godot/imported/pad_bp.obj-22d98703a636c885b522807907f58bcd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

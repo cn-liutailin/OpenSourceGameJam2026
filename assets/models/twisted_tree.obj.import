@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b468cdj5okqd"
+path="res://.godot/imported/twisted_tree.obj-e5eaa8c81f2301d6e3cbdcd8322fbd1e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/twisted_tree.obj-e5eaa8c81f2301d6e3cbdcd8322fbd1e.mesh"]
+
+source_file="res://assets/models/twisted_tree.obj"
+dest_files=["res://.godot/imported/twisted_tree.obj-e5eaa8c81f2301d6e3cbdcd8322fbd1e.mesh", "res://.godot/imported/twisted_tree.obj-e5eaa8c81f2301d6e3cbdcd8322fbd1e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
